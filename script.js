@@ -355,3 +355,105 @@ const cosmetici = [
         inStock: true
     }
 ];
+
+const makeupContainer = document.getElementById('makeup-container');
+
+for (const makeup of cosmetici) {
+    
+//     const newCard = document.createElement('div');
+
+//     const nameSpan = document.createElement('span');
+//     const nameNode = document.createTextNode('nome:' + makeup.nome);
+//     newCard.appendChild(nameNode);
+//     newCard.appendChild(nameSpan);
+
+//     const brandSpan = document.createElement('span');
+//     brandSpan.appendChild(document.createTextNode('marca: ' + makeup.marca))
+//     newCard.appendChild(brandSpan);
+
+//     const priceSpan = document.createElement('span');
+//     priceSpan.appendChild(document.createTextNode('prezzo:' + makeup.prezzo + '€'));
+//     newCard.appendChild(priceSpan);
+
+//      const compositionSpan = document.createElement('span');
+//      compositionSpan.appendChild(document.createTextNode('composizione:' + makeup.ingredientiPrincipali.joi(',') ));
+//     newCard.appendChild(compositionSpan);
+
+
+
+
+
+//     makeupContainer.appendChild(newCard); // ti crea dei div vuoti
+
+const makeupString = `
+<div class="makeup-card">
+    <span>nome:${makeup.nome}</span>
+    <span>marca:${makeup.marca}</span>
+    <span>prezzo:${makeup.prezzo}</span>
+    <span>composizione:${makeup.ingredientiPrincipali.join(',')}</span>
+</div>`
+
+makeupContainer.innerHTML += makeupString;
+
+}
+
+//programmazione reativa
+//per gestire gli eleventi devo dire al mio programma cosa deve fare
+
+//funzione di callback
+
+function pressedButton() {
+    alert("non esagerare!!!")
+    
+}
+
+//addEventList
+
+const myButton = document.getElementById('press-counter');
+
+
+let totalPress = 0;
+
+function addPress() {
+    totalPress += 1;
+
+    console.log(totalPress);
+
+    const displayer = document.getElementById('press-displayer');
+
+    displayer.innerHTML += "hai schiacciato" + totalPress + "volte<br>";
+    
+}
+
+myButton.addEventListener('click', addPress);
+
+//classlist toggle
+
+const switchButton = document.getElementById('switch-btn');
+
+function switchON() {
+    console.log('acceso');
+    switchButton.classList.toggle('on');
+
+    const span = switchButton.querySelector('p');
+    
+    if (span.innerText === 'OFF') {
+        span.innerText = 'ON';
+    } else {
+        span.innerText = 'OFF';
+    }
+}
+
+switchButton.addEventListener('click', switchON);
+
+
+
+
+
+//mouse enter/leave
+
+const badDiv = document.getElementById('bad-div');
+
+badDiv.addEventListener('mouseenter', () => badDiv.innerHTML = 'che fai?? mi tocchi??');
+badDiv.addEventListener('mouseleave', () => badDiv.innerHTML = 'fai attenzione!!');
+

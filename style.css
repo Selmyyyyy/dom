@@ -1,14 +1,56 @@
-.invisible{
+.invisible {
     display: none;
 }
 
-.card{
+.card {
     border: 3px solid crimson;
     padding: 8px;
     border-radius: 8px;
 }
 
 
-.green-background{
+.green-background {
     background-color: greenyellow;
+}
+
+.makeup-card {
+    display: flex;
+    flex-direction: column;
+    gap: 2;
+    padding: 20px;
+    width: 300px;
+}
+
+#makeup-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    box-shadow: 10px 5px 5px red;
+
+}
+
+.switch{
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    border: none;
+    background-color: brown;
+    box-shadow: 10px 5px 5px red;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    color: white;
+}
+
+.on{
+    background-color: yellow;
+    color: black;
+    box-shadow: inset 10px 5px 5px  greenyellow;
+
+}
+
+.bad{
+    height: 100px;
+    width: 100px;
+    background-color: red;
 }
