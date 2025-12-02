@@ -205,3 +205,42 @@ orderTitleBtn.addEventListener('click', orderGamesByTitle);
 /// completare le schede dei giochi rendendole molto belle! (con tutte le proprietà)
 /// aggiungere l'ordinamento per prezzo (dal più economico al più caro)
 /// aggiungere l'ordinamento per rating (dal rating migliore al peggiore)
+
+
+// const makeupContainer = document.getElementById('makeup-container');
+
+// for (const makeup of cosmetici) {
+
+//     // const newCard = document.createElement('div');
+//     // newCard.classList.add('makeup-card')
+
+//     // const nameSpan = document.createElement('span');
+//     // const nameNode = document.createTextNode('nome: ' + makeup.nome);
+//     // nameSpan.appendChild(nameNode);
+//     // newCard.appendChild(nameSpan);
+
+//     // const brandSpan = document.createElement('span');
+//     // brandSpan.appendChild(document.createTextNode('marca: ' + makeup.marca));
+//     // newCard.appendChild(brandSpan);
+
+//     // const priceSpan = document.createElement('span');
+//     // priceSpan.appendChild(document.createTextNode('prezzo: ' + makeup.prezzo + ' €'));
+//     // newCard.appendChild(priceSpan);
+
+//     // const compositionSpan = document.createElement('span');
+//     // compositionSpan.appendChild(document.createTextNode('composizione: ' + makeup.ingredientiPrincipali.join(', ')));
+//     // newCard.appendChild(compositionSpan);
+
+//     // makeupContainer.appendChild(newCard);
+
+//     const makeupString = `
+//     <div class="makeup-card">
+//         <span>nome: ${makeup.nome}</span>
+//         <span>marca: ${makeup.marca}</span>
+//         <span>prezzo: ${makeup.prezzo}</span>
+//         <span>composizione: ${makeup.ingredientiPrincipali.join(', ')}</span>
+//     </div>`
+
+//     makeupContainer.innerHTML += makeupString;
+
+// }
